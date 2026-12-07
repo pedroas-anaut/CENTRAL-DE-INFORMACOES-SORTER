@@ -1,103 +1,15 @@
 {
  "ok": true,
- "atualizado": "2026-12-06T18:02:02.571-03:00",
+ "atualizado": "2026-12-07T06:01:39.818-03:00",
  "fonte": "SAP via BigQuery (n8n)",
  "dados_ate": "2026-12-06T03:01:07",
  "ordens": [
-  {
-   "ordem": "5895849",
-   "equip": "10878305",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_INFEED 12",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "5895859",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMPR",
-   "descricao": "Desentupir pia do DML do mezanino",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "OFICIAL"
-  },
-  {
-   "ordem": "5910434",
-   "equip": "10831304",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_ANALISE INFEED 03",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "5910429",
-   "equip": "10879398",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
-   "tipo": "ZMSO",
-   "descricao": "MT_T2A_AJ_PP_AJUSTE CORTINA CHUTE 32",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "5910432",
-   "equip": "10879402",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
-   "tipo": "ZMSO",
-   "descricao": "MT_T2A_AJ_PP_AJUSTE CORTINA CHUTE 36",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "5910416",
-   "equip": "10878250",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_INFEED 01",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "5935787",
-   "equip": "10879259",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMME",
-   "descricao": "MT_T1B_AJ_PT_ MELHORIA NAS HCS 14",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETRON"
-  },
   {
    "ordem": "5935751",
    "equip": "10878779",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMSO",
    "descricao": "MT_T1B_TR_PT_INFEED 22",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "5935758",
-   "equip": "11353160",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1A_TR_SP_ BOTÃO VERDE DANIFICADO",
    "status": "Criada",
    "inicio": "",
    "programada": "",
@@ -115,116 +27,6 @@
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "5935753",
-   "equip": "10878283",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_INFEED 07",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9039877",
-   "equip": "10879272",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_A110 EIXO COM RUIDO",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9039876",
-   "equip": "10879303",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_C140 EIXO DANIFICADA",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9085343",
-   "equip": "11310356",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMSO",
-   "descricao": "MT_T2_AJ_PT_ROLETE DE ENTRADA DANIFICADO",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9098022",
-   "equip": "11310347",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_VOLUMOSO AMARELO TALISCA",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9098019",
-   "equip": "10878270",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_INFEED C005",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9098021",
-   "equip": "11310347",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_VOLUMOSO AMARELO ROLETES",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9097559",
-   "equip": "10878250",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_INFEED C001",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9098020",
-   "equip": "10878287",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_INFEED C008 - TROCA DA CORR",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9099970",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AD0-SMAN",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1A_AJ_SP_INSTALAÇÃO DE TELA",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
    "ordem": "9099968",
    "equip": "10878280",
    "local": "MLB-XSP10-E264-AUT-CRS1",
@@ -236,95 +38,7 @@
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "9112059",
-   "equip": "10879304",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMSC",
-   "descricao": "MT_T2_AJ_PP_regularização  de régua",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETRON"
-  },
-  {
-   "ordem": "9127003",
-   "equip": "10879265",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1A_AJ_SP_ROLAMENTO DA LONA A040",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9126989",
-   "equip": "11310350",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMSO",
-   "descricao": "MT_T2_AJ_SP_VOL. AMARELO:  RUÍDO",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9127002",
-   "equip": "10879332",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT - VULCANIZAÇÃOD A LONA D130",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
    "ordem": "9126993",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9127007",
-   "equip": "10879287",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1A_TR_PT_HC 28 TRAVADA",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9126997",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_HIDRANTE",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9126995",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
-   "status": "Criada",
-   "inicio": "",
-   "programada": "",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9126992",
    "equip": "",
    "local": "MLB-XSP10-E264",
    "tipo": "ZMSO",
@@ -346,7 +60,18 @@
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "9126998",
+   "ordem": "9099970",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AD0-SMAN",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1A_AJ_SP_INSTALAÇÃO DE TELA",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126992",
    "equip": "",
    "local": "MLB-XSP10-E264",
    "tipo": "ZMSO",
@@ -357,33 +82,33 @@
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "9126996",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
+   "ordem": "5910434",
+   "equip": "10831304",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "descricao": "MT_T1_AJ_SP_ANALISE INFEED 03",
    "status": "Criada",
    "inicio": "",
    "programada": "",
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "9126999",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
+   "ordem": "9127007",
+   "equip": "10879287",
+   "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "descricao": "MT_T1A_TR_PT_HC 28 TRAVADA",
    "status": "Criada",
    "inicio": "",
    "programada": "",
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "9126990",
-   "equip": "11953860",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "ordem": "9098019",
+   "equip": "10878270",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMSO",
-   "descricao": "MT_T1B_AJ_PT - TROCA DO ROLAMENTO DE",
+   "descricao": "MT_T1B_TR_PT_INFEED C005",
    "status": "Criada",
    "inicio": "",
    "programada": "",
@@ -401,11 +126,77 @@
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "9126991",
+   "ordem": "5910416",
+   "equip": "10878250",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_INFEED 01",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "5895849",
+   "equip": "10878305",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_INFEED 12",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9098021",
+   "equip": "11310347",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_VOLUMOSO AMARELO ROLETES",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126989",
+   "equip": "11310350",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMSO",
+   "descricao": "MT_T2_AJ_SP_VOL. AMARELO:  RUÍDO",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126999",
    "equip": "",
    "local": "MLB-XSP10-E264",
    "tipo": "ZMSO",
    "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "5935758",
+   "equip": "11353160",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1A_TR_SP_ BOTÃO VERDE DANIFICADO",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "5910432",
+   "equip": "10879402",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "tipo": "ZMSO",
+   "descricao": "MT_T2A_AJ_PP_AJUSTE CORTINA CHUTE 36",
    "status": "Criada",
    "inicio": "",
    "programada": "",
@@ -423,6 +214,215 @@
    "responsavel": "ELETMEC"
   },
   {
+   "ordem": "9098022",
+   "equip": "11310347",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_VOLUMOSO AMARELO TALISCA",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9097559",
+   "equip": "10878250",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_INFEED C001",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126996",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "5910429",
+   "equip": "10879398",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "tipo": "ZMSO",
+   "descricao": "MT_T2A_AJ_PP_AJUSTE CORTINA CHUTE 32",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9127003",
+   "equip": "10879265",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1A_AJ_SP_ROLAMENTO DA LONA A040",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "5935787",
+   "equip": "10879259",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMME",
+   "descricao": "MT_T1B_AJ_PT_ MELHORIA NAS HCS 14",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETRON"
+  },
+  {
+   "ordem": "9039877",
+   "equip": "10879272",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_A110 EIXO COM RUIDO",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126990",
+   "equip": "11953860",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_AJ_PT - TROCA DO ROLAMENTO DE",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "5935753",
+   "equip": "10878283",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_INFEED 07",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9127002",
+   "equip": "10879332",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT - VULCANIZAÇÃOD A LONA D130",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126995",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126991",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126998",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9039876",
+   "equip": "10879303",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_C140 EIXO DANIFICADA",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9126997",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_HIDRANTE",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9098020",
+   "equip": "10878287",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_INFEED C008 - TROCA DA CORR",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "5895859",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMPR",
+   "descricao": "Desentupir pia do DML do mezanino",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "OFICIAL"
+  },
+  {
+   "ordem": "9112059",
+   "equip": "10879304",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMSC",
+   "descricao": "MT_T2_AJ_PP_regularização  de régua",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETRON"
+  },
+  {
+   "ordem": "9085343",
+   "equip": "11310356",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMSO",
+   "descricao": "MT_T2_AJ_PT_ROLETE DE ENTRADA DANIFICADO",
+   "status": "Criada",
+   "inicio": "",
+   "programada": "",
+   "responsavel": "ELETMEC"
+  },
+  {
    "ordem": "5113471",
    "equip": "10878282",
    "local": "MLB-XSP10-E264-AUT-CRS1",
@@ -432,39 +432,6 @@
    "inicio": "",
    "programada": "2025-11-21",
    "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9030241",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "1D_ANAUT_MONITORAMENTO INFEED INF",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-23",
-   "responsavel": "ANAUT_02"
-  },
-  {
-   "ordem": "9030372",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-23",
-   "responsavel": "ANAUT_05"
-  },
-  {
-   "ordem": "9030217",
-   "equip": "10831337",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-23",
-   "responsavel": "ANAUT_02"
   },
   {
    "ordem": "9030214",
@@ -498,6 +465,39 @@
    "inicio": "2026-11-23",
    "programada": "2026-11-23",
    "responsavel": "ANAUT_02"
+  },
+  {
+   "ordem": "9030217",
+   "equip": "10831337",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-23",
+   "responsavel": "ANAUT_02"
+  },
+  {
+   "ordem": "9030241",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "1D_ANAUT_MONITORAMENTO INFEED INF",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-23",
+   "responsavel": "ANAUT_02"
+  },
+  {
+   "ordem": "9030372",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-23",
+   "responsavel": "ANAUT_05"
   },
   {
    "ordem": "9088769",
@@ -544,22 +544,22 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9030373",
+   "ordem": "9030242",
    "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "descricao": "1D_ANAUT_MONITORAMENTO INFEED INF",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-24",
    "responsavel": "ANAUT_05"
   },
   {
-   "ordem": "9030242",
+   "ordem": "9030373",
    "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "local": "MLB-XSP10-E264-AUT",
    "tipo": "ZMPS",
-   "descricao": "1D_ANAUT_MONITORAMENTO INFEED INF",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-24",
@@ -577,11 +577,44 @@
    "responsavel": "LIDER_10"
   },
   {
+   "ordem": "9081104",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMPR",
+   "descricao": "REFORMA NAS PAREDES EXTERNAS DO CONTROL",
+   "status": "Liberada",
+   "inicio": "2026-11-29",
+   "programada": "2026-11-25",
+   "responsavel": "LIDER_10"
+  },
+  {
    "ordem": "9081105",
    "equip": "",
    "local": "MLB-XSP10-E264",
    "tipo": "ZMPR",
    "descricao": "TROCA DAS FECHADURAS BANHEIROS",
+   "status": "Liberada",
+   "inicio": "2026-11-25",
+   "programada": "2026-11-25",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9081089",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMPR",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_HIDRANTE",
+   "status": "Liberada",
+   "inicio": "2026-11-25",
+   "programada": "2026-11-25",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9055805",
+   "equip": "",
+   "local": "MLB-XSP10-E264-OUT-WC01",
+   "tipo": "ZMPS",
+   "descricao": "F_7D_OFICIAL_PREV. 2 BANHEIROS D33/RP3",
    "status": "Liberada",
    "inicio": "2026-11-25",
    "programada": "2026-11-25",
@@ -610,44 +643,22 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9081104",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMPR",
-   "descricao": "REFORMA NAS PAREDES EXTERNAS DO CONTROL",
-   "status": "Liberada",
-   "inicio": "2026-11-29",
-   "programada": "2026-11-25",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9055805",
-   "equip": "",
-   "local": "MLB-XSP10-E264-OUT-WC01",
+   "ordem": "5621996",
+   "equip": "10032855",
+   "local": "MLB-XSP10-E264-TRI-ESTE",
    "tipo": "ZMPS",
-   "descricao": "F_7D_OFICIAL_PREV. 2 BANHEIROS D33/RP3",
+   "descricao": "P_6M_ELETMEC_PREVENTIVA MÓDULO ESTEIRA",
    "status": "Liberada",
-   "inicio": "2026-11-25",
-   "programada": "2026-11-25",
-   "responsavel": "LIDER_10"
+   "inicio": "",
+   "programada": "2026-11-26",
+   "responsavel": "LIDER_3"
   },
   {
-   "ordem": "9081089",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMPR",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_HIDRANTE",
-   "status": "Liberada",
-   "inicio": "2026-11-25",
-   "programada": "2026-11-25",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9081096",
-   "equip": "10032656",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_AJ_PT - REALIZAR A INST FERROLHO",
+   "ordem": "5918650",
+   "equip": "13234762",
+   "local": "MLB-XSP10-E264-UTI-BOMB",
+   "tipo": "ZMPS",
+   "descricao": "F_1S_ELETMEC_TESTE CASA DE BOMBAS",
    "status": "Liberada",
    "inicio": "2026-11-26",
    "programada": "2026-11-26",
@@ -665,28 +676,6 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "5918650",
-   "equip": "13234762",
-   "local": "MLB-XSP10-E264-UTI-BOMB",
-   "tipo": "ZMPS",
-   "descricao": "F_1S_ELETMEC_TESTE CASA DE BOMBAS",
-   "status": "Liberada",
-   "inicio": "2026-11-26",
-   "programada": "2026-11-26",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "5621996",
-   "equip": "10032855",
-   "local": "MLB-XSP10-E264-TRI-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_ELETMEC_PREVENTIVA MÓDULO ESTEIRA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-26",
-   "responsavel": "LIDER_3"
-  },
-  {
    "ordem": "9081095",
    "equip": "10032651",
    "local": "MLB-XSP10-E264-OUT-DOCA",
@@ -696,6 +685,28 @@
    "inicio": "2026-11-26",
    "programada": "2026-11-26",
    "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9081096",
+   "equip": "10032656",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_AJ_PT - REALIZAR A INST FERROLHO",
+   "status": "Liberada",
+   "inicio": "2026-11-26",
+   "programada": "2026-11-26",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9030324",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_RELATORIO METRICAS OPERACIONAIS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-27",
+   "responsavel": "ANAUT_02"
   },
   {
    "ordem": "9030245",
@@ -709,11 +720,11 @@
    "responsavel": "ANAUT_02"
   },
   {
-   "ordem": "9030324",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
+   "ordem": "9030302",
+   "equip": "11953867",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
-   "descricao": "1D_RELATORIO METRICAS OPERACIONAIS",
+   "descricao": "7D_ANAUT_MONITORAMENTO PYMES",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-27",
@@ -731,15 +742,15 @@
    "responsavel": "ELM_034"
   },
   {
-   "ordem": "9030302",
-   "equip": "11953867",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "ordem": "9030290",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO PYMES",
+   "descricao": "7D_ANAUT_MONITORAMENTO MOTOR LINEAR SUP",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-27",
-   "responsavel": "ANAUT_02"
+   "responsavel": "ANAUT_05"
   },
   {
    "ordem": "9030376",
@@ -753,63 +764,8 @@
    "responsavel": "ANAUT_05"
   },
   {
-   "ordem": "9030290",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO MOTOR LINEAR SUP",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-27",
-   "responsavel": "ANAUT_05"
-  },
-  {
-   "ordem": "9030246",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "1D_ANAUT_MONITORAMENTO INFEED INF",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-28",
-   "responsavel": "ANAUT_05"
-  },
-  {
-   "ordem": "9030410",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANALISE CONSUMO ENERGIA ELÉTRICA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-28",
-   "responsavel": "ANAUT_02"
-  },
-  {
    "ordem": "9030296",
    "equip": "11442860",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO PYMES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-28",
-   "responsavel": "ANAUT_05"
-  },
-  {
-   "ordem": "9030377",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-28",
-   "responsavel": "ANAUT_05"
-  },
-  {
-   "ordem": "9030299",
-   "equip": "11442861",
    "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
    "descricao": "7D_ANAUT_MONITORAMENTO PYMES",
@@ -830,121 +786,55 @@
    "responsavel": "ANAUT_02"
   },
   {
-   "ordem": "9029490",
-   "equip": "10878730",
+   "ordem": "9030410",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANALISE CONSUMO ENERGIA ELÉTRICA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-28",
+   "responsavel": "ANAUT_02"
+  },
+  {
+   "ordem": "9030299",
+   "equip": "11442861",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO PYMES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-28",
+   "responsavel": "ANAUT_05"
+  },
+  {
+   "ordem": "9030246",
+   "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "1D_ANAUT_MONITORAMENTO INFEED INF",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-28",
+   "responsavel": "ANAUT_05"
+  },
+  {
+   "ordem": "9030377",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-28",
+   "responsavel": "ANAUT_05"
+  },
+  {
+   "ordem": "9029486",
+   "equip": "10879223",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
    "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9029470",
-   "equip": "10831335",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_INSPEÇÃO DOS RODIZIOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9029969",
-   "equip": "10831344",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9030024",
-   "equip": "10831336",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9100000",
-   "equip": "",
-   "local": "MLB-XSP10-E264-TRI-AERE",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_AJ_SP - AJUSTE DE ESCORREGADORES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9030120",
-   "equip": "11765172",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_INSPEÇÃO DE GERADOR 3",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9030028",
-   "equip": "10831338",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9029442",
-   "equip": "10831318",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_INSPEÇÃO DOS RODIZIOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9029580",
-   "equip": "10831339",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_REVISÃO DAS PORTINHOLAS/HCs",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9099966",
-   "equip": "10878760",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_INFEED D018",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9030032",
-   "equip": "10831339",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-29",
@@ -962,41 +852,19 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9029486",
-   "equip": "10879223",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
+   "ordem": "9104313",
+   "equip": "",
+   "local": "MLB-XSP10-E264-OUT-WC01",
+   "tipo": "ZMPR",
+   "descricao": "MT_T1A_TR_SP_MANUTENÇÃO DOS BANHEIROS",
    "status": "Liberada",
-   "inicio": "",
+   "inicio": "2026-11-28",
    "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
+   "responsavel": "OFC_012"
   },
   {
-   "ordem": "9029961",
-   "equip": "10831342",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9029572",
-   "equip": "10831337",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_REVISÃO DAS PORTINHOLAS/HCs",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-29",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9030020",
-   "equip": "10831337",
+   "ordem": "9030032",
+   "equip": "10831339",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
    "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
@@ -1017,11 +885,44 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9029474",
-   "equip": "10878729",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "ordem": "9099966",
+   "equip": "10878760",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_INFEED D018",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9029969",
+   "equip": "10831344",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
    "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
+   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9100000",
+   "equip": "",
+   "local": "MLB-XSP10-E264-TRI-AERE",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_AJ_SP - AJUSTE DE ESCORREGADORES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9029965",
+   "equip": "10831343",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-29",
@@ -1039,19 +940,52 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9104313",
-   "equip": "",
-   "local": "MLB-XSP10-E264-OUT-WC01",
-   "tipo": "ZMPR",
-   "descricao": "MT_T1A_TR_SP_MANUTENÇÃO DOS BANHEIROS",
+   "ordem": "9099967",
+   "equip": "10878779",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_INFEED A022",
    "status": "Liberada",
-   "inicio": "2026-11-28",
+   "inicio": "",
    "programada": "2026-11-29",
-   "responsavel": "OFC_012"
+   "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9029568",
-   "equip": "10831336",
+   "ordem": "9030015",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_ELETMEC_LIMPEZA NOS CHUTES EXTERNOS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9030020",
+   "equip": "10831337",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9029572",
+   "equip": "10831337",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_ELETMEC_REVISÃO DAS PORTINHOLAS/HCs",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9029580",
+   "equip": "10831339",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
    "descricao": "P_7D_ELETMEC_REVISÃO DAS PORTINHOLAS/HCs",
@@ -1072,15 +1006,59 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9099967",
-   "equip": "10878779",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_INFEED A022",
+   "ordem": "9030028",
+   "equip": "10831338",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-29",
-   "responsavel": "LIDER_5"
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9030120",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9029470",
+   "equip": "10831335",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_2S_ELETMEC_INSPEÇÃO DOS RODIZIOS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9029442",
+   "equip": "10831318",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_2S_ELETMEC_INSPEÇÃO DOS RODIZIOS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9029961",
+   "equip": "10831342",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
   },
   {
    "ordem": "9029973",
@@ -1088,6 +1066,17 @@
    "local": "MLB-XSP10-E264-AUT-OUTF",
    "tipo": "ZMPS",
    "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9029474",
+   "equip": "10878729",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-29",
@@ -1105,92 +1094,37 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9030015",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "ordem": "9029568",
+   "equip": "10831336",
+   "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_LIMPEZA NOS CHUTES EXTERNOS",
+   "descricao": "P_7D_ELETMEC_REVISÃO DAS PORTINHOLAS/HCs",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-29",
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9029965",
-   "equip": "10831343",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "ordem": "9029490",
+   "equip": "10878730",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
+   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-11-29",
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9085820",
-   "equip": "10831339",
+   "ordem": "9030024",
+   "equip": "10831336",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO INFEED SUP",
+   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
    "status": "Liberada",
    "inicio": "",
-   "programada": "2026-11-30",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9030224",
-   "equip": "10831339",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-11-30",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9030208",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
-   "status": "Liberada",
-   "inicio": "2026-12-01",
-   "programada": "2026-11-30",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9030148",
-   "equip": "11765172",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
-   "status": "Liberada",
-   "inicio": "2026-11-30",
-   "programada": "2026-11-30",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9029278",
-   "equip": "10032369",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
-   "status": "Liberada",
-   "inicio": "2026-11-30",
-   "programada": "2026-11-30",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9030069",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AD0-OFIC",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
-   "status": "Liberada",
-   "inicio": "2026-11-30",
-   "programada": "2026-11-30",
-   "responsavel": "LIDER_10"
+   "programada": "2026-11-29",
+   "responsavel": "LIDER_8"
   },
   {
    "ordem": "9030433",
@@ -1198,17 +1132,6 @@
    "local": "MLB-XSP10-E264-AUT",
    "tipo": "ZMPS",
    "descricao": "7D_ANAUT_ANALISE ZPCM",
-   "status": "Liberada",
-   "inicio": "2026-11-30",
-   "programada": "2026-11-30",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9030429",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO OEE",
    "status": "Liberada",
    "inicio": "2026-11-30",
    "programada": "2026-11-30",
@@ -1226,22 +1149,11 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9029252",
-   "equip": "10032372",
-   "local": "MLB-XSP10-E264-SUB",
+   "ordem": "9030069",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AD0-OFIC",
    "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
-   "status": "Liberada",
-   "inicio": "2026-11-30",
-   "programada": "2026-11-30",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9029282",
-   "equip": "10032322",
-   "local": "MLB-XSP10-E264-AD1-ADE1",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
    "status": "Liberada",
    "inicio": "2026-11-30",
    "programada": "2026-11-30",
@@ -1259,8 +1171,107 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "5721099",
-   "equip": "10032711",
+   "ordem": "9029282",
+   "equip": "10032322",
+   "local": "MLB-XSP10-E264-AD1-ADE1",
+   "tipo": "ZMPS",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "status": "Liberada",
+   "inicio": "2026-11-30",
+   "programada": "2026-11-30",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9030148",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "status": "Liberada",
+   "inicio": "2026-11-30",
+   "programada": "2026-11-30",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9030208",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "status": "Liberada",
+   "inicio": "2026-12-01",
+   "programada": "2026-11-30",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9029252",
+   "equip": "10032372",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
+   "status": "Liberada",
+   "inicio": "2026-11-30",
+   "programada": "2026-11-30",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9030224",
+   "equip": "10831339",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-30",
+   "responsavel": "ANAUT_01"
+  },
+  {
+   "ordem": "9029278",
+   "equip": "10032369",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
+   "status": "Liberada",
+   "inicio": "2026-11-30",
+   "programada": "2026-11-30",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9085820",
+   "equip": "10831339",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO INFEED SUP",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-11-30",
+   "responsavel": "ANAUT_01"
+  },
+  {
+   "ordem": "9030429",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO OEE",
+   "status": "Liberada",
+   "inicio": "2026-11-30",
+   "programada": "2026-11-30",
+   "responsavel": "ANAUT_01"
+  },
+  {
+   "ordem": "9030282",
+   "equip": "11353160",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
+   "status": "Liberada",
+   "inicio": "2026-12-01",
+   "programada": "2026-12-01",
+   "responsavel": "ANAUT_01"
+  },
+  {
+   "ordem": "5721116",
+   "equip": "10032728",
    "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
    "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
@@ -1292,6 +1303,28 @@
    "responsavel": "LIDER_10"
   },
   {
+   "ordem": "5721099",
+   "equip": "10032711",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "tipo": "ZMPS",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-01",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9029284",
+   "equip": "10032346",
+   "local": "MLB-XSP10-E264-AD1-ELET",
+   "tipo": "ZMPS",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-01",
+   "responsavel": "LIDER_10"
+  },
+  {
    "ordem": "5721098",
    "equip": "10032710",
    "local": "MLB-XSP10-E264-OUT-DOCA",
@@ -1314,55 +1347,44 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9029284",
-   "equip": "10032346",
-   "local": "MLB-XSP10-E264-AD1-ELET",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-01",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9030282",
-   "equip": "11353160",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
-   "status": "Liberada",
-   "inicio": "2026-12-01",
-   "programada": "2026-12-01",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "5721116",
-   "equip": "10032728",
+   "ordem": "5721101",
+   "equip": "10032713",
    "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
    "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
    "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-01",
+   "inicio": "2026-12-02",
+   "programada": "2026-12-02",
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9114223",
-   "equip": "10831321",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMSO",
-   "descricao": "MT_T2_AJ_SP_LIMPEZA DO ACRILICO INFEED",
+   "ordem": "9030150",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
    "status": "Liberada",
-   "inicio": "2026-12-01",
+   "inicio": "2026-12-02",
    "programada": "2026-12-02",
-   "responsavel": "ELETMEC"
+   "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9029285",
-   "equip": "10032323",
-   "local": "MLB-XSP10-E264-AD1-SCPD",
+   "ordem": "9029280",
+   "equip": "10032369",
+   "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
+   "status": "Liberada",
+   "inicio": "2026-12-02",
+   "programada": "2026-12-02",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9029254",
+   "equip": "10032372",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
    "status": "Liberada",
    "inicio": "2026-12-02",
    "programada": "2026-12-02",
@@ -1378,6 +1400,17 @@
    "inicio": "",
    "programada": "2026-12-02",
    "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9114223",
+   "equip": "10831321",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMSO",
+   "descricao": "MT_T2_AJ_SP_LIMPEZA DO ACRILICO INFEED",
+   "status": "Liberada",
+   "inicio": "2026-12-01",
+   "programada": "2026-12-02",
+   "responsavel": "ELETMEC"
   },
   {
    "ordem": "9114068",
@@ -1402,48 +1435,15 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9030150",
-   "equip": "11765172",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "ordem": "9114222",
+   "equip": "10879442",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "tipo": "ZMSO",
+   "descricao": "MT_T2_AJ_SP_AJUSTE SENSOR CHUTE 77",
    "status": "Liberada",
-   "inicio": "2026-12-02",
+   "inicio": "2026-12-01",
    "programada": "2026-12-02",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9029254",
-   "equip": "10032372",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
-   "status": "Liberada",
-   "inicio": "2026-12-02",
-   "programada": "2026-12-02",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "5721101",
-   "equip": "10032713",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
-   "status": "Liberada",
-   "inicio": "2026-12-02",
-   "programada": "2026-12-02",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "5721100",
-   "equip": "10032712",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
-   "status": "Liberada",
-   "inicio": "2026-12-02",
-   "programada": "2026-12-02",
-   "responsavel": "LIDER_10"
+   "responsavel": "ELETMEC"
   },
   {
    "ordem": "5721102",
@@ -1468,15 +1468,15 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079544",
-   "equip": "",
-   "local": "MLB-XSP10-E264-INB-WC01",
+   "ordem": "9030493",
+   "equip": "13039112",
+   "local": "MLB-XSP10-E264-AUT-ES10",
    "tipo": "ZMPS",
-   "descricao": "F_7D_OFICIAL_PREV.BANHEIROS D96/RP5",
+   "descricao": "P_1S_ELETMEC_INSPEÇÃO SEMANAL ESTEIRA",
    "status": "Liberada",
    "inicio": "2026-12-02",
    "programada": "2026-12-02",
-   "responsavel": "LIDER_10"
+   "responsavel": "LIDER_5"
   },
   {
    "ordem": "9114067",
@@ -1490,70 +1490,125 @@
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "9114222",
-   "equip": "10879442",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
-   "tipo": "ZMSO",
-   "descricao": "MT_T2_AJ_SP_AJUSTE SENSOR CHUTE 77",
-   "status": "Liberada",
-   "inicio": "2026-12-01",
-   "programada": "2026-12-02",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9030493",
-   "equip": "13039112",
-   "local": "MLB-XSP10-E264-AUT-ES10",
-   "tipo": "ZMPS",
-   "descricao": "P_1S_ELETMEC_INSPEÇÃO SEMANAL ESTEIRA",
-   "status": "Liberada",
-   "inicio": "2026-12-02",
-   "programada": "2026-12-02",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9029280",
-   "equip": "10032369",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
-   "status": "Liberada",
-   "inicio": "2026-12-02",
-   "programada": "2026-12-02",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9030100",
-   "equip": "11765172",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 3",
-   "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9029288",
-   "equip": "10032430",
-   "local": "MLB-XSP10-E264-INB-RECE",
+   "ordem": "9029285",
+   "equip": "10032323",
+   "local": "MLB-XSP10-E264-AD1-SCPD",
    "tipo": "ZMPS",
    "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
    "status": "Liberada",
+   "inicio": "2026-12-02",
+   "programada": "2026-12-02",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "5721100",
+   "equip": "10032712",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "tipo": "ZMPS",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
+   "status": "Liberada",
+   "inicio": "2026-12-02",
+   "programada": "2026-12-02",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9079544",
+   "equip": "",
+   "local": "MLB-XSP10-E264-INB-WC01",
+   "tipo": "ZMPS",
+   "descricao": "F_7D_OFICIAL_PREV.BANHEIROS D96/RP5",
+   "status": "Liberada",
+   "inicio": "2026-12-02",
+   "programada": "2026-12-02",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9079790",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079807",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9030525",
+   "equip": "",
+   "local": "MLB-XSP10-E264-INB-DOCA",
+   "tipo": "ZMPS",
+   "descricao": "F_7D_ELETMEC_DOCAS E NIVELADORAS 97-126",
+   "status": "Liberada",
+   "inicio": "2026-12-03",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9067045",
+   "equip": "11310355",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1B_TR_PT_EIXO DE CABECEIRA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9030108",
+   "equip": "10032372",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 2",
+   "status": "Liberada",
    "inicio": "2026-12-03",
    "programada": "2026-12-03",
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079446",
-   "equip": "10831318",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "ordem": "9079372",
+   "equip": "10032372",
+   "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
    "status": "Liberada",
    "inicio": "2026-12-03",
    "programada": "2026-12-03",
-   "responsavel": "LIDER_5"
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "5721105",
+   "equip": "10032717",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "tipo": "ZMPS",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
+   "status": "Liberada",
+   "inicio": "2026-12-03",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9030104",
+   "equip": "10032369",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 1",
+   "status": "Liberada",
+   "inicio": "2026-12-03",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_10"
   },
   {
    "ordem": "9116764",
@@ -1578,15 +1633,15 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9117115",
-   "equip": "10878574",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1A_TR_PP_CARRIER 221 DANIFICADO",
+   "ordem": "5721107",
+   "equip": "10032719",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "tipo": "ZMPS",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
    "status": "Liberada",
    "inicio": "2026-12-03",
    "programada": "2026-12-03",
-   "responsavel": "ELM_024"
+   "responsavel": "LIDER_10"
   },
   {
    "ordem": "9029287",
@@ -1600,22 +1655,66 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079790",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "ordem": "9029288",
+   "equip": "10032430",
+   "local": "MLB-XSP10-E264-INB-RECE",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
    "status": "Liberada",
-   "inicio": "",
+   "inicio": "2026-12-03",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9081116",
+   "equip": "11353159",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
+   "status": "Liberada",
+   "inicio": "2026-12-03",
    "programada": "2026-12-03",
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "5721107",
-   "equip": "10032719",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "ordem": "9030179",
+   "equip": "11820095",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
+   "descricao": "P_7D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERMELHA",
+   "status": "Liberada",
+   "inicio": "2026-12-03",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9117115",
+   "equip": "10878574",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1A_TR_PP_CARRIER 221 DANIFICADO",
+   "status": "Liberada",
+   "inicio": "2026-12-03",
+   "programada": "2026-12-03",
+   "responsavel": "ELM_024"
+  },
+  {
+   "ordem": "9079906",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AD0-OFIC",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
+   "status": "Liberada",
+   "inicio": "2026-12-03",
+   "programada": "2026-12-03",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9030100",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 3",
    "status": "Liberada",
    "inicio": "2026-12-03",
    "programada": "2026-12-03",
@@ -1633,13 +1732,13 @@
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9067045",
-   "equip": "11310355",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1B_TR_PT_EIXO DE CABECEIRA",
+   "ordem": "9079446",
+   "equip": "10831318",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
    "status": "Liberada",
-   "inicio": "",
+   "inicio": "2026-12-03",
    "programada": "2026-12-03",
    "responsavel": "LIDER_5"
   },
@@ -1666,102 +1765,14 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9030104",
-   "equip": "10032369",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 1",
-   "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079372",
-   "equip": "10032372",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
-   "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9030179",
-   "equip": "11820095",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERMELHA",
-   "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9030525",
+   "ordem": "9079552",
    "equip": "",
-   "local": "MLB-XSP10-E264-INB-DOCA",
+   "local": "MLB-XSP10-E264-OUT-WC02",
    "tipo": "ZMPS",
-   "descricao": "F_7D_ELETMEC_DOCAS E NIVELADORAS 97-126",
+   "descricao": "F_7D_OFICIAL_PREV. 2 BANHEIROS D32/RP4",
    "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9081116",
-   "equip": "11353159",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
-   "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9030108",
-   "equip": "10032372",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 2",
-   "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "5721105",
-   "equip": "10032717",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
-   "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079807",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-03",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079906",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AD0-OFIC",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
-   "status": "Liberada",
-   "inicio": "2026-12-03",
-   "programada": "2026-12-03",
+   "inicio": "2026-12-04",
+   "programada": "2026-12-04",
    "responsavel": "LIDER_10"
   },
   {
@@ -1776,19 +1787,30 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079373",
-   "equip": "10032372",
+   "ordem": "9079953",
+   "equip": "11765172",
    "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
    "status": "Liberada",
-   "inicio": "2026-12-04",
+   "inicio": "",
    "programada": "2026-12-04",
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9029290",
-   "equip": "10032432",
+   "ordem": "5721110",
+   "equip": "10032722",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "tipo": "ZMPS",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-04",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9029289",
+   "equip": "10032431",
    "local": "MLB-XSP10-E264-INB-RECE",
    "tipo": "ZMPS",
    "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
@@ -1798,8 +1820,8 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9029289",
-   "equip": "10032431",
+   "ordem": "9029290",
+   "equip": "10032432",
    "local": "MLB-XSP10-E264-INB-RECE",
    "tipo": "ZMPS",
    "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
@@ -1820,158 +1842,59 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079953",
-   "equip": "11765172",
+   "ordem": "9079373",
+   "equip": "10032372",
    "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-04",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9080117",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-04",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9030522",
-   "equip": "",
-   "local": "MLB-XSP10-E264-INB-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "F_7D_ELETMEC_DOCAS E NIVELADORAS 66-96",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-04",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079552",
-   "equip": "",
-   "local": "MLB-XSP10-E264-OUT-WC02",
-   "tipo": "ZMPS",
-   "descricao": "F_7D_OFICIAL_PREV. 2 BANHEIROS D32/RP4",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
    "status": "Liberada",
    "inicio": "2026-12-04",
    "programada": "2026-12-04",
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "5721110",
-   "equip": "10032722",
+   "ordem": "9079391",
+   "equip": "10032369",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-05",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "5721112",
+   "equip": "10032724",
    "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
    "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
    "status": "Liberada",
    "inicio": "",
-   "programada": "2026-12-04",
+   "programada": "2026-12-05",
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079641",
+   "ordem": "9079374",
+   "equip": "10032372",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-05",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9079908",
    "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "local": "MLB-XSP10-E264-AD0-OFIC",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
+   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079925",
-   "equip": "",
-   "local": "MLB-XSP10-E264-TRI",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO ESTEIRA RX",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9080183",
-   "equip": "13039112",
-   "local": "MLB-XSP10-E264-AUT-ES10",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079721",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029565",
-   "equip": "10831339",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_AUT_INSP SENSORES CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9016479",
-   "equip": "10878947",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_ANAUT_PREVENTIVA_CLIENT",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9029564",
-   "equip": "10831337",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_AUT_INSP SENSORES CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029482",
-   "equip": "10879230",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_INSPEÇÃO E LIMPEZA DO TRACK",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079513",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
+   "responsavel": "LIDER_10"
   },
   {
    "ordem": "9128118",
@@ -1985,107 +1908,30 @@
    "responsavel": "ELETMEC"
   },
   {
-   "ordem": "9079775",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "ordem": "9128117",
+   "equip": "10032562",
+   "local": "MLB-XSP10-E264-INB-DOCA",
+   "tipo": "ZMSO",
+   "descricao": "MT_T2_TR_PT_TROCA DE FONTE DOCA 104",
+   "status": "Liberada",
+   "inicio": "2026-12-05",
+   "programada": "2026-12-05",
+   "responsavel": "ELETMEC"
+  },
+  {
+   "ordem": "9079954",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
+   "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9016477",
-   "equip": "10878454",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_ANAUT_PREVENTIVA_CLIENT",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9079826",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079971",
-   "equip": "11820095",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": " P_1D_ELETMEC_INSPEÇÃO_ESTEIRAS_VERMELHA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029563",
-   "equip": "10831336",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_AUT_INSP SENSORES CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079666",
-   "equip": "11310347",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079990",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079685",
-   "equip": "11310355",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079624",
-   "equip": "10831335",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "5721113",
-   "equip": "10032725",
+   "ordem": "5721115",
+   "equip": "10032727",
    "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
    "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
@@ -2095,8 +1941,8 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "5721115",
-   "equip": "10032727",
+   "ordem": "5721113",
+   "equip": "10032725",
    "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
    "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
@@ -2117,50 +1963,6 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079954",
-   "equip": "11765172",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079391",
-   "equip": "10032369",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9016480",
-   "equip": "10879143",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_ANAUT_PREVENTIVA_CLIENT",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9079843",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
    "ordem": "9079660",
    "equip": "",
    "local": "MLB-XSP10-E264-EXT-WC01",
@@ -2170,171 +1972,6 @@
    "inicio": "",
    "programada": "2026-12-05",
    "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079758",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079908",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AD0-OFIC",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079374",
-   "equip": "10032372",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9080118",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9016478",
-   "equip": "10878650",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_ANAUT_PREVENTIVA_CLIENT",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "5721112",
-   "equip": "10032724",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-05",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9128117",
-   "equip": "10032562",
-   "local": "MLB-XSP10-E264-INB-DOCA",
-   "tipo": "ZMSO",
-   "descricao": "MT_T2_TR_PT_TROCA DE FONTE DOCA 104",
-   "status": "Liberada",
-   "inicio": "2026-12-05",
-   "programada": "2026-12-05",
-   "responsavel": "ELETMEC"
-  },
-  {
-   "ordem": "9030029",
-   "equip": "10831338",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9030025",
-   "equip": "10831336",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9029487",
-   "equip": "10879223",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029966",
-   "equip": "10831343",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029974",
-   "equip": "10831345",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079528",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_INSP E LIMPEZA SENSORES INFEEDS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "5830504",
-   "equip": "10878322",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_3M_ELETMEC_INSPEÇÃO DO PAINEL ELÉTRICO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "5830532",
-   "equip": "10879348",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_3M_ELETMEC_INSPEÇÃO DO PAINEL ELÉTRICO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
   },
   {
    "ordem": "9085707",
@@ -2348,39 +1985,6 @@
    "responsavel": "ANAUT_04"
   },
   {
-   "ordem": "9085711",
-   "equip": "10878740",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9085719",
-   "equip": "10878742",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9128424",
-   "equip": "10879345",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMME",
-   "descricao": "MT_T1B_AJ_SP_MELHORIA NOS INFEEDS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
    "ordem": "9127005",
    "equip": "10878287",
    "local": "MLB-XSP10-E264-AUT-CRS1",
@@ -2392,15 +1996,15 @@
    "responsavel": "LIDER_3"
   },
   {
-   "ordem": "9079541",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AD1-WC02",
+   "ordem": "9080153",
+   "equip": "10831316",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
-   "descricao": "F_7D_OFICIAL_PREV.8 BANHEIROS ADM UNISEX",
+   "descricao": "7D_ANAUT_MONITORAMENTO SISTEMA VAHLE INF",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-06",
-   "responsavel": "LIDER_10"
+   "responsavel": "ANAUT_04"
   },
   {
    "ordem": "9029577",
@@ -2414,103 +2018,15 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9030017",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_ELETMEC_LIMPEZA NOS CHUTES INTERNOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9080156",
-   "equip": "10831333",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO SISTEMA VAHLE SUP",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9085754",
-   "equip": "10879235",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9085743",
-   "equip": "10879232",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9079535",
-   "equip": "10831338",
+   "ordem": "9029581",
+   "equip": "10831339",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "P_1M_AUT_INSP SENSORES CONVENYORS",
+   "descricao": "P_7D_ELETMEC_REVISÃO DAS PORTINHOLAS/HCs",
    "status": "Liberada",
-   "inicio": "",
+   "inicio": "2026-12-06",
    "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9085747",
-   "equip": "10879233",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "5830516",
-   "equip": "10878815",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_3M_ELETMEC_INSPEÇÃO DO PAINEL ELÉTRICO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "5830515",
-   "equip": "10878814",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_3M_ELETMEC_INSPEÇÃO DO PAINEL ELÉTRICO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "5830503",
-   "equip": "10878321",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_3M_ELETMEC_INSPEÇÃO DO PAINEL ELÉTRICO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
+   "responsavel": "LIDER_7"
   },
   {
    "ordem": "9029962",
@@ -2519,29 +2035,7 @@
    "tipo": "ZMPS",
    "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
    "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029479",
-   "equip": "10879222",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029475",
-   "equip": "10878729",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
-   "status": "Liberada",
-   "inicio": "",
+   "inicio": "2026-12-06",
    "programada": "2026-12-06",
    "responsavel": "LIDER_7"
   },
@@ -2552,27 +2046,60 @@
    "tipo": "ZMPS",
    "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
    "status": "Liberada",
-   "inicio": "",
+   "inicio": "2026-12-06",
    "programada": "2026-12-06",
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9029491",
-   "equip": "10878730",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "ordem": "9029974",
+   "equip": "10831345",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
    "tipo": "ZMPS",
-   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
+   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
    "status": "Liberada",
-   "inicio": "",
+   "inicio": "2026-12-06",
    "programada": "2026-12-06",
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9030113",
-   "equip": "10032369",
-   "local": "MLB-XSP10-E264-SUB",
+   "ordem": "9030017",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
    "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_INSPEÇÃO DE GERADOR 1",
+   "descricao": "P_1M_ELETMEC_LIMPEZA NOS CHUTES INTERNOS",
+   "status": "Liberada",
+   "inicio": "2026-12-06",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9029966",
+   "equip": "10831343",
+   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_INSPEÇÃO SENSORES JAM",
+   "status": "Liberada",
+   "inicio": "2026-12-06",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "5830516",
+   "equip": "10878815",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_3M_ELETMEC_INSPEÇÃO DO PAINEL ELÉTRICO",
+   "status": "Liberada",
+   "inicio": "2026-12-06",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9127006",
+   "equip": "",
+   "local": "MLB-XSP10-E264-TRI-BUFF",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1A_AJ_SP_INSTALAÇÃO DE MESAS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-06",
@@ -2590,81 +2117,15 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9080153",
-   "equip": "10831316",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO SISTEMA VAHLE INF",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9030121",
-   "equip": "11765172",
+   "ordem": "9030113",
+   "equip": "10032369",
    "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "descricao": "P_7D_ELETMEC_INSPEÇÃO DE GERADOR 1",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-06",
    "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9127006",
-   "equip": "",
-   "local": "MLB-XSP10-E264-TRI-BUFF",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1A_AJ_SP_INSTALAÇÃO DE MESAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "5830514",
-   "equip": "10878813",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_3M_ELETMEC_INSPEÇÃO DO PAINEL ELÉTRICO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9030021",
-   "equip": "10831337",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9029581",
-   "equip": "10831339",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_REVISÃO DAS PORTINHOLAS/HCs",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9030033",
-   "equip": "10831339",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELEMEC_RETIRADA DE PCTS CONVENYORS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-06",
-   "responsavel": "LIDER_3"
   },
   {
    "ordem": "9029573",
@@ -2678,6 +2139,28 @@
    "responsavel": "LIDER_7"
   },
   {
+   "ordem": "9128424",
+   "equip": "10879345",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMME",
+   "descricao": "MT_T1B_AJ_SP_MELHORIA NOS INFEEDS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9030121",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_10"
+  },
+  {
    "ordem": "9029569",
    "equip": "10831336",
    "local": "MLB-XSP10-E264-AUT-SIST",
@@ -2689,15 +2172,169 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9030016",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-OUTF",
+   "ordem": "9079535",
+   "equip": "10831338",
+   "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_LIMPEZA NOS CHUTES EXTERNOS",
+   "descricao": "P_1M_AUT_INSP SENSORES CONVENYORS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-06",
    "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9029487",
+   "equip": "10879223",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9085747",
+   "equip": "10879233",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9029479",
+   "equip": "10879222",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9080156",
+   "equip": "10831333",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO SISTEMA VAHLE SUP",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9085743",
+   "equip": "10879232",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9085754",
+   "equip": "10879235",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9029491",
+   "equip": "10878730",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9085711",
+   "equip": "10878740",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9079528",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_INSP E LIMPEZA SENSORES INFEEDS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9029475",
+   "equip": "10878729",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_AUT_LIMPEZA DA CAMÊRA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9085719",
+   "equip": "10878742",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1S_ANAUT_CONT TRIGGER E RECENTER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9079541",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AD1-WC02",
+   "tipo": "ZMPS",
+   "descricao": "F_7D_OFICIAL_PREV.8 BANHEIROS ADM UNISEX",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-06",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "5918659",
+   "equip": "",
+   "local": "MLB-XSP10-E264-UTI-SDCI",
+   "tipo": "ZMPS",
+   "descricao": "P_1M_EXTERNO_INSPEÇÃO SDAI",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_9"
+  },
+  {
+   "ordem": "9030180",
+   "equip": "11820095",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "P_7D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERMELHA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
   },
   {
    "ordem": "9079498",
@@ -2705,6 +2342,303 @@
    "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
    "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9099971",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9099973",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9099972",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "5918663",
+   "equip": "13237456",
+   "local": "MLB-XSP10-E264-UTI-ILEM",
+   "tipo": "ZMPS",
+   "descricao": "F_1M_ELETMEC_TESTE BLOCO ILUMINAÇÃO EMER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_9"
+  },
+  {
+   "ordem": "5780116",
+   "equip": "10032857",
+   "local": "MLB-XSP10-E264-TRI-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "P_6M_ELETMEC_PREVENTIVA MÓDULO ESTEIRA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9099974",
+   "equip": "",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_HIDRANTE",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9079393",
+   "equip": "10032369",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9080206",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_PREV_RETIRADA D PACOTES HCS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079376",
+   "equip": "10032372",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9080012",
+   "equip": "10831337",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "ANAUT_01"
+  },
+  {
+   "ordem": "9079870",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079992",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079668",
+   "equip": "11310347",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079687",
+   "equip": "11310355",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079973",
+   "equip": "11820095",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMPS",
+   "descricao": " P_1D_ELETMEC_INSPEÇÃO_ESTEIRAS_VERMELHA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9080185",
+   "equip": "13039112",
+   "local": "MLB-XSP10-E264-AUT-ES10",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079956",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9079777",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079515",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079468",
+   "equip": "10831335",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079927",
+   "equip": "",
+   "local": "MLB-XSP10-E264-TRI",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO ESTEIRA RX",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079723",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9080008",
+   "equip": "10831336",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "ANAUT_02"
+  },
+  {
+   "ordem": "9079811",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079626",
+   "equip": "10831335",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079845",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079450",
+   "equip": "10831318",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-07",
@@ -2722,26 +2656,15 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079450",
-   "equip": "10831318",
+   "ordem": "9079828",
+   "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-07",
    "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9029481",
-   "equip": "10878737",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_INSPEÇÃO E LIMPEZA DO TRACK",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
   },
   {
    "ordem": "9079760",
@@ -2766,6 +2689,17 @@
    "responsavel": "LIDER_5"
   },
   {
+   "ordem": "9029481",
+   "equip": "10878737",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_2S_ELETMEC_INSPEÇÃO E LIMPEZA DO TRACK",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "LIDER_8"
+  },
+  {
    "ordem": "9079706",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS1",
@@ -2777,17 +2711,6 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9080137",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "ANAUT_05"
-  },
-  {
    "ordem": "9030434",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT",
@@ -2797,6 +2720,17 @@
    "inicio": "",
    "programada": "2026-12-07",
    "responsavel": "ANAUT_01"
+  },
+  {
+   "ordem": "9080137",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-07",
+   "responsavel": "ANAUT_05"
   },
   {
    "ordem": "9080120",
@@ -2843,51 +2777,7 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9099971",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9099979",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9099976",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_HIDRANTE",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_10"
-  },
-  {
    "ordem": "9099977",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_EXTINTOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9099972",
    "equip": "",
    "local": "MLB-XSP10-E264",
    "tipo": "ZMSO",
@@ -2920,18 +2810,7 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9099974",
-   "equip": "",
-   "local": "MLB-XSP10-E264",
-   "tipo": "ZMSO",
-   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_HIDRANTE",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9099973",
+   "ordem": "9099979",
    "equip": "",
    "local": "MLB-XSP10-E264",
    "tipo": "ZMSO",
@@ -2942,279 +2821,15 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079828",
+   "ordem": "9099976",
    "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9030180",
-   "equip": "11820095",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERMELHA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "5918659",
-   "equip": "",
-   "local": "MLB-XSP10-E264-UTI-SDCI",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_EXTERNO_INSPEÇÃO SDAI",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_9"
-  },
-  {
-   "ordem": "5918663",
-   "equip": "13237456",
-   "local": "MLB-XSP10-E264-UTI-ILEM",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_TESTE BLOCO ILUMINAÇÃO EMER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_9"
-  },
-  {
-   "ordem": "5780116",
-   "equip": "10032857",
-   "local": "MLB-XSP10-E264-TRI-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_ELETMEC_PREVENTIVA MÓDULO ESTEIRA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079927",
-   "equip": "",
-   "local": "MLB-XSP10-E264-TRI",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO ESTEIRA RX",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079376",
-   "equip": "10032372",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
+   "local": "MLB-XSP10-E264",
+   "tipo": "ZMSO",
+   "descricao": "MT_T1_AJ_SP_FALTA_PINTURA_PISO_HIDRANTE",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-07",
    "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079393",
-   "equip": "10032369",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079956",
-   "equip": "11765172",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079992",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079870",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9080012",
-   "equip": "10831337",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9080008",
-   "equip": "10831336",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "ANAUT_02"
-  },
-  {
-   "ordem": "9080206",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_PREV_RETIRADA D PACOTES HCS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079973",
-   "equip": "11820095",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": " P_1D_ELETMEC_INSPEÇÃO_ESTEIRAS_VERMELHA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079668",
-   "equip": "11310347",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079687",
-   "equip": "11310355",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9080185",
-   "equip": "13039112",
-   "local": "MLB-XSP10-E264-AUT-ES10",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079515",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079777",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079468",
-   "equip": "10831335",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079811",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079845",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079723",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079626",
-   "equip": "10831335",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-07",
-   "responsavel": "LIDER_8"
   },
   {
    "ordem": "9079911",
@@ -3239,31 +2854,9 @@
    "responsavel": "ANAUT_05"
   },
   {
-   "ordem": "9079499",
+   "ordem": "9079795",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079829",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079812",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
    "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
    "status": "Liberada",
@@ -3272,15 +2865,48 @@
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9030101",
-   "equip": "11765172",
+   "ordem": "9079451",
+   "equip": "10831318",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079778",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079377",
+   "equip": "10032372",
    "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
    "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9030045",
+   "equip": "10032853",
+   "local": "MLB-XSP10-E264-TRI-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "LIDER_8"
   },
   {
    "ordem": "5768913",
@@ -3305,17 +2931,6 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9030045",
-   "equip": "10032853",
-   "local": "MLB-XSP10-E264-TRI-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "LIDER_8"
-  },
-  {
    "ordem": "9079928",
    "equip": "",
    "local": "MLB-XSP10-E264-TRI",
@@ -3327,22 +2942,22 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079377",
+   "ordem": "9030109",
    "equip": "10032372",
    "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
+   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 2",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9030109",
-   "equip": "10032372",
+   "ordem": "9079394",
+   "equip": "10032369",
    "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 2",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
@@ -3360,11 +2975,11 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079394",
-   "equip": "10032369",
+   "ordem": "9030101",
+   "equip": "11765172",
    "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
+   "descricao": "F_7D_ELETMEC_INSPEÇÃO DE GERADOR 3",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
@@ -3404,15 +3019,15 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079993",
-   "equip": "",
+   "ordem": "9085831",
+   "equip": "10831336",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "descricao": "7D_ANAUT_MONITORAMENTO INFEED SUP",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
-   "responsavel": "LIDER_5"
+   "responsavel": "ANAUT_01"
   },
   {
    "ordem": "9080207",
@@ -3437,39 +3052,6 @@
    "responsavel": "ANAUT_05"
   },
   {
-   "ordem": "9079871",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9085831",
-   "equip": "10831336",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO INFEED SUP",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9080015",
-   "equip": "10831338",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "ANAUT_02"
-  },
-  {
    "ordem": "9068341",
    "equip": "10879266",
    "local": "MLB-XSP10-E264-AUT-SIST",
@@ -3481,15 +3063,26 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079669",
-   "equip": "11310347",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "ordem": "9079871",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
    "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9080015",
+   "equip": "10831338",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO TRANSPORTADORES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "ANAUT_02"
   },
   {
    "ordem": "9029698",
@@ -3508,6 +3101,17 @@
    "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
    "descricao": " P_1D_ELETMEC_INSPEÇÃO_ESTEIRAS_VERMELHA",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079669",
+   "equip": "11310347",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
@@ -3536,11 +3140,33 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079778",
+   "ordem": "9079846",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079812",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079993",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
@@ -3558,33 +3184,22 @@
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9079627",
-   "equip": "10831335",
+   "ordem": "9079516",
+   "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079846",
-   "equip": "",
+   "ordem": "9079627",
+   "equip": "10831335",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079516",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
@@ -3602,15 +3217,26 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079761",
+   "ordem": "9079829",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
-   "responsavel": "LIDER_8"
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079499",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "LIDER_5"
   },
   {
    "ordem": "9079644",
@@ -3618,6 +3244,17 @@
    "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
    "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-08",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079761",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-08",
@@ -3635,28 +3272,6 @@
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9079795",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079451",
-   "equip": "10831318",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-08",
-   "responsavel": "LIDER_5"
-  },
-  {
    "ordem": "9080121",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT",
@@ -3666,6 +3281,61 @@
    "inicio": "",
    "programada": "2026-12-08",
    "responsavel": "ANAUT_02"
+  },
+  {
+   "ordem": "9029304",
+   "equip": "10032613",
+   "local": "MLB-XSP10-E264-OUT-EXPE",
+   "tipo": "ZMPS",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9029297",
+   "equip": "10032439",
+   "local": "MLB-XSP10-E264-INB-RECE",
+   "tipo": "ZMPS",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9085827",
+   "equip": "10831338",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO INFEED INF",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9085823",
+   "equip": "10831337",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO INFEED INF",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "ANAUT_01"
+  },
+  {
+   "ordem": "9079872",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
   },
   {
    "ordem": "9080208",
@@ -3679,6 +3349,50 @@
    "responsavel": "LIDER_7"
   },
   {
+   "ordem": "9079994",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9081112",
+   "equip": "10879280",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9080055",
+   "equip": "10879280",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9080058",
+   "equip": "11353160",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "ANAUT_01"
+  },
+  {
    "ordem": "9079670",
    "equip": "11310347",
    "local": "MLB-XSP10-E264-AUT-ESTE",
@@ -3690,33 +3404,11 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9079912",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AD0-OFIC",
+   "ordem": "9029729",
+   "equip": "11310355",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
-   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9080122",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9079500",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
+   "descricao": "P_7D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-09",
@@ -3745,15 +3437,37 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9079645",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "ordem": "9080187",
+   "equip": "13039112",
+   "local": "MLB-XSP10-E264-AUT-ES10",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
+   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-09",
    "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9079779",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079725",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_3"
   },
   {
    "ordem": "9079470",
@@ -3767,15 +3481,158 @@
    "responsavel": "LIDER_3"
   },
   {
-   "ordem": "9029729",
-   "equip": "11310355",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "ordem": "9079628",
+   "equip": "10831335",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "P_7D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9079517",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-09",
    "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079813",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079708",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9079830",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9079500",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079762",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9079645",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9080139",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9079912",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AD0-OFIC",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9080122",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9079796",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079452",
+   "equip": "10831318",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079847",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
   },
   {
    "ordem": "9079736",
@@ -3789,17 +3646,6 @@
    "responsavel": "LIDER_3"
   },
   {
-   "ordem": "9080187",
-   "equip": "13039112",
-   "local": "MLB-XSP10-E264-AUT-ES10",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
-  },
-  {
    "ordem": "9079929",
    "equip": "",
    "local": "MLB-XSP10-E264-TRI",
@@ -3809,17 +3655,6 @@
    "inicio": "",
    "programada": "2026-12-09",
    "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079395",
-   "equip": "10032369",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_10"
   },
   {
    "ordem": "9079958",
@@ -3844,26 +3679,15 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079779",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "ordem": "9079395",
+   "equip": "10032369",
+   "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-09",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9079628",
-   "equip": "10831335",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
+   "responsavel": "LIDER_10"
   },
   {
    "ordem": "9079549",
@@ -3875,105 +3699,6 @@
    "inicio": "",
    "programada": "2026-12-09",
    "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9079796",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9029303",
-   "equip": "10032612",
-   "local": "MLB-XSP10-E264-OUT-EXPE",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079725",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9079813",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9029301",
-   "equip": "10032610",
-   "local": "MLB-XSP10-E264-OUT-EXPE",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079847",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079762",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029299",
-   "equip": "10032608",
-   "local": "MLB-XSP10-E264-OUT-EXPE",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029304",
-   "equip": "10032613",
-   "local": "MLB-XSP10-E264-OUT-EXPE",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
   },
   {
    "ordem": "9029302",
@@ -4009,6 +3734,17 @@
    "responsavel": "LIDER_7"
   },
   {
+   "ordem": "9029301",
+   "equip": "10032610",
+   "local": "MLB-XSP10-E264-OUT-EXPE",
+   "tipo": "ZMPS",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-09",
+   "responsavel": "LIDER_7"
+  },
+  {
    "ordem": "9029300",
    "equip": "10032609",
    "local": "MLB-XSP10-E264-OUT-EXPE",
@@ -4020,31 +3756,9 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9079517",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9080139",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9029297",
-   "equip": "10032439",
-   "local": "MLB-XSP10-E264-INB-RECE",
+   "ordem": "9029303",
+   "equip": "10032612",
+   "local": "MLB-XSP10-E264-OUT-EXPE",
    "tipo": "ZMPS",
    "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
    "status": "Liberada",
@@ -4053,125 +3767,59 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9079452",
-   "equip": "10831318",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "ordem": "9029299",
+   "equip": "10032608",
+   "local": "MLB-XSP10-E264-OUT-EXPE",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9080055",
-   "equip": "10879280",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9079708",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-09",
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9081112",
-   "equip": "10879280",
-   "local": "MLB-XSP10-E264-AUT-SIST",
+   "ordem": "9079396",
+   "equip": "10032369",
+   "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9079872",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079830",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9085827",
-   "equip": "10831338",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO INFEED INF",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "ANAUT_04"
-  },
-  {
-   "ordem": "9079994",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9085823",
-   "equip": "10831337",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO INFEED INF",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9080058",
-   "equip": "11353160",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-09",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9079471",
-   "equip": "10831335",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-10",
-   "responsavel": "LIDER_3"
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9080064",
+   "equip": "11353159",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "ANAUT_01"
+  },
+  {
+   "ordem": "9085835",
+   "equip": "10831339",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO INFEED SUP",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "ANAUT_04"
+  },
+  {
+   "ordem": "9079780",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_7"
   },
   {
    "ordem": "5621988",
@@ -4207,19 +3855,8 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "5721120",
-   "equip": "10032732",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9029307",
-   "equip": "10032616",
+   "ordem": "9029309",
+   "equip": "10032618",
    "local": "MLB-XSP10-E264-OUT-EXPE",
    "tipo": "ZMPS",
    "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
@@ -4227,28 +3864,6 @@
    "inicio": "",
    "programada": "2026-12-10",
    "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079629",
-   "equip": "10831335",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9085835",
-   "equip": "10831339",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO INFEED SUP",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "ANAUT_04"
   },
   {
    "ordem": "9079930",
@@ -4284,17 +3899,6 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079396",
-   "equip": "10032369",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DIARIA DE GERADOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_10"
-  },
-  {
    "ordem": "9079553",
    "equip": "",
    "local": "MLB-XSP10-E264-OUT-WC02",
@@ -4304,6 +3908,17 @@
    "inicio": "",
    "programada": "2026-12-10",
    "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9080061",
+   "equip": "10879308",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "ANAUT_01"
   },
   {
    "ordem": "9080209",
@@ -4317,11 +3932,11 @@
    "responsavel": "LIDER_3"
   },
   {
-   "ordem": "9081117",
-   "equip": "10879279",
+   "ordem": "9079873",
+   "equip": "",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-10",
@@ -4339,44 +3954,22 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9079873",
-   "equip": "",
+   "ordem": "9081117",
+   "equip": "10879279",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-10",
    "responsavel": "LIDER_3"
   },
   {
-   "ordem": "9080061",
-   "equip": "10879308",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9080064",
-   "equip": "11353159",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO DUMPER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "ANAUT_01"
-  },
-  {
-   "ordem": "9079671",
-   "equip": "11310347",
+   "ordem": "9079690",
+   "equip": "11310355",
    "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
+   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-10",
@@ -4394,11 +3987,11 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9079690",
-   "equip": "11310355",
+   "ordem": "9079671",
+   "equip": "11310347",
    "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
+   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-10",
@@ -4416,44 +4009,22 @@
    "responsavel": "LIDER_3"
   },
   {
-   "ordem": "9080188",
-   "equip": "13039112",
-   "local": "MLB-XSP10-E264-AUT-ES10",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079780",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079518",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_3"
-  },
-  {
    "ordem": "9079726",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
    "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9079629",
+   "equip": "10831335",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-10",
@@ -4471,11 +4042,66 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9079814",
+   "ordem": "9079518",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079471",
+   "equip": "10831335",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079646",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9079797",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
    "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9079501",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_7"
+  },
+  {
+   "ordem": "9079709",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-10",
@@ -4504,17 +4130,6 @@
    "responsavel": "LIDER_3"
   },
   {
-   "ordem": "9079646",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_7"
-  },
-  {
    "ordem": "9079831",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS1",
@@ -4524,39 +4139,6 @@
    "inicio": "",
    "programada": "2026-12-10",
    "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079501",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9079797",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_3"
-  },
-  {
-   "ordem": "9079709",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_3"
   },
   {
    "ordem": "9080140",
@@ -4581,6 +4163,28 @@
    "responsavel": "ANAUT_04"
   },
   {
+   "ordem": "9079814",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_3"
+  },
+  {
+   "ordem": "9080188",
+   "equip": "13039112",
+   "local": "MLB-XSP10-E264-AUT-ES10",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_7"
+  },
+  {
    "ordem": "9079913",
    "equip": "",
    "local": "MLB-XSP10-E264-AD0-OFIC",
@@ -4590,6 +4194,17 @@
    "inicio": "",
    "programada": "2026-12-10",
    "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9029306",
+   "equip": "10032615",
+   "local": "MLB-XSP10-E264-OUT-EXPE",
+   "tipo": "ZMPS",
+   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_7"
   },
   {
    "ordem": "9029308",
@@ -4603,19 +4218,8 @@
    "responsavel": "LIDER_7"
   },
   {
-   "ordem": "9029309",
-   "equip": "10032618",
-   "local": "MLB-XSP10-E264-OUT-EXPE",
-   "tipo": "ZMPS",
-   "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_7"
-  },
-  {
-   "ordem": "9029306",
-   "equip": "10032615",
+   "ordem": "9029307",
+   "equip": "10032616",
    "local": "MLB-XSP10-E264-OUT-EXPE",
    "tipo": "ZMPS",
    "descricao": "F_1M_ELETMEC_PREV PAINEL ENERGIZADO",
@@ -4658,41 +4262,19 @@
    "responsavel": "LIDER_9"
   },
   {
-   "ordem": "5721126",
-   "equip": "10032738",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "5721117",
-   "equip": "10032729",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "5721121",
-   "equip": "10032733",
-   "local": "MLB-XSP10-E264-OUT-DOCA",
-   "tipo": "ZMPS",
-   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-10",
-   "responsavel": "LIDER_10"
-  },
-  {
    "ordem": "5721124",
    "equip": "10032736",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "tipo": "ZMPS",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "5721126",
+   "equip": "10032738",
    "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
    "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
@@ -4713,8 +4295,19 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "5721122",
-   "equip": "10032734",
+   "ordem": "5721117",
+   "equip": "10032729",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
+   "tipo": "ZMPS",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-10",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "5721120",
+   "equip": "10032732",
    "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
    "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
@@ -4735,58 +4328,25 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079914",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AD0-OFIC",
+   "ordem": "5721121",
+   "equip": "10032733",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
-   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
    "status": "Liberada",
    "inicio": "",
-   "programada": "2026-12-11",
+   "programada": "2026-12-10",
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079454",
-   "equip": "10831318",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "ordem": "5721122",
+   "equip": "10032734",
+   "local": "MLB-XSP10-E264-OUT-DOCA",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "descricao": "P_6M_EXTERNO_INSPEÇÃO NIVELADORAS DOCAS",
    "status": "Liberada",
    "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079764",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079630",
-   "equip": "10831335",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079960",
-   "equip": "11765172",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
+   "programada": "2026-12-10",
    "responsavel": "LIDER_10"
   },
   {
@@ -4812,26 +4372,15 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079380",
-   "equip": "10032372",
-   "local": "MLB-XSP10-E264-SUB",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_10"
-  },
-  {
-   "ordem": "9080124",
+   "ordem": "9079815",
    "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
-   "responsavel": "ANAUT_02"
+   "responsavel": "LIDER_5"
   },
   {
    "ordem": "9079397",
@@ -4845,11 +4394,33 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079874",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
+   "ordem": "9079960",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9079727",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079710",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
@@ -4867,11 +4438,132 @@
    "responsavel": "LIDER_5"
   },
   {
+   "ordem": "9029662",
+   "equip": "10879279",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_2S_ELETMEC_LUBRIFICAÇÃO DOS DUMPERS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079519",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9029668",
+   "equip": "10879309",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_2S_ELETMEC_LUBRIFICAÇÃO DOS DUMPERS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079764",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079874",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079849",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9080070",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO MOTOR LINEAR INF",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "ANAUT_02"
+  },
+  {
+   "ordem": "9079454",
+   "equip": "10831318",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079798",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9080124",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "ANAUT_02"
+  },
+  {
    "ordem": "9079996",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
    "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079781",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
@@ -4889,30 +4581,8 @@
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9029662",
-   "equip": "10879279",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_LUBRIFICAÇÃO DOS DUMPERS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_5"
-  },
-  {
    "ordem": "9029664",
    "equip": "10879280",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_LUBRIFICAÇÃO DOS DUMPERS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9029668",
-   "equip": "10879309",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
    "descricao": "P_2S_ELETMEC_LUBRIFICAÇÃO DOS DUMPERS",
@@ -4933,11 +4603,11 @@
    "responsavel": "ANAUT_01"
   },
   {
-   "ordem": "9079672",
-   "equip": "11310347",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "ordem": "9079630",
+   "equip": "10831335",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES XD",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
@@ -4955,53 +4625,64 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079977",
-   "equip": "11820095",
+   "ordem": "9079914",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AD0-OFIC",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_OFICIAL_MANUTENÇÃO_DE_GAIOLAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "LIDER_10"
+  },
+  {
+   "ordem": "9080141",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "ANAUT_05"
+  },
+  {
+   "ordem": "9079672",
+   "equip": "11310347",
    "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
-   "descricao": " P_1D_ELETMEC_INSPEÇÃO_ESTEIRAS_VERMELHA",
+   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_AMARELA",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9080189",
-   "equip": "13039112",
-   "local": "MLB-XSP10-E264-AUT-ES10",
+   "ordem": "9080067",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
+   "descricao": "7D_ANAUT_MONITORAMENTO MOTOR LINEAR SUP",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-11",
+   "responsavel": "ANAUT_05"
+  },
+  {
+   "ordem": "9079502",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079519",
+   "ordem": "9079832",
    "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079815",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079849",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
    "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
    "status": "Liberada",
@@ -5010,11 +4691,11 @@
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9079727",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "ordem": "9079977",
+   "equip": "11820095",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
    "tipo": "ZMPS",
-   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
+   "descricao": " P_1D_ELETMEC_INSPEÇÃO_ESTEIRAS_VERMELHA",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
@@ -5032,37 +4713,26 @@
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9080067",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "ordem": "9079380",
+   "equip": "10032372",
+   "local": "MLB-XSP10-E264-SUB",
    "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO MOTOR LINEAR SUP",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
-   "responsavel": "ANAUT_05"
+   "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079781",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "ordem": "9080189",
+   "equip": "13039112",
+   "local": "MLB-XSP10-E264-AUT-ES10",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
+   "descricao": "F_1D_ELETMEC_ESTEIRA SIMPLES",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-11",
    "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9080070",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO MOTOR LINEAR INF",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "ANAUT_02"
   },
   {
    "ordem": "9079647",
@@ -5074,61 +4744,6 @@
    "inicio": "",
    "programada": "2026-12-11",
    "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079798",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079832",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079710",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079502",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS INF.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9080141",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-11",
-   "responsavel": "ANAUT_05"
   },
   {
    "ordem": "9080150",
@@ -5153,33 +4768,22 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9080125",
+   "ordem": "9079711",
    "equip": "",
-   "local": "MLB-XSP10-E264-AUT",
-   "tipo": "ZMPS",
-   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "ANAUT_02"
-  },
-  {
-   "ordem": "9079455",
-   "equip": "10831318",
    "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-12",
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9079473",
-   "equip": "10831335",
+   "ordem": "9079816",
+   "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-12",
@@ -5197,6 +4801,17 @@
    "responsavel": "LIDER_10"
   },
   {
+   "ordem": "9080125",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT",
+   "tipo": "ZMPS",
+   "descricao": "1D_GERENCIAMENTO EVENTOS E PARADAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "ANAUT_02"
+  },
+  {
    "ordem": "9079932",
    "equip": "",
    "local": "MLB-XSP10-E264-TRI",
@@ -5206,6 +4821,17 @@
    "inicio": "",
    "programada": "2026-12-12",
    "responsavel": "LIDER_8"
+  },
+  {
+   "ordem": "9079961",
+   "equip": "11765172",
+   "local": "MLB-XSP10-E264-SUB",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "LIDER_10"
   },
   {
    "ordem": "9079398",
@@ -5230,15 +4856,37 @@
    "responsavel": "LIDER_10"
   },
   {
-   "ordem": "9079961",
-   "equip": "11765172",
-   "local": "MLB-XSP10-E264-SUB",
+   "ordem": "9029791",
+   "equip": "10831339",
+   "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "F_1D_ELETMEC_INSPEÇÃO DE GERADOR 3",
+   "descricao": "P_1M_ELETMEC_PREV_LUBRIFICAÇÃO",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-12",
-   "responsavel": "LIDER_10"
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079875",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9080211",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-SIST",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_PREV_RETIRADA D PACOTES HCS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "LIDER_5"
   },
   {
    "ordem": "9081113",
@@ -5246,28 +4894,6 @@
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
    "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9081119",
-   "equip": "10879280",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9029791",
-   "equip": "10831339",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "P_1M_ELETMEC_PREV_LUBRIFICAÇÃO",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-12",
@@ -5285,17 +4911,6 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079875",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-SIST",
-   "tipo": "ZMPS",
-   "descricao": "1D_INSP DE LONAS E GUIAS DE TRANSFER",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "LIDER_5"
-  },
-  {
    "ordem": "9029790",
    "equip": "10831338",
    "local": "MLB-XSP10-E264-AUT-SIST",
@@ -5307,15 +4922,37 @@
    "responsavel": "LIDER_5"
   },
   {
-   "ordem": "9080211",
-   "equip": "",
+   "ordem": "9081119",
+   "equip": "10879280",
    "local": "MLB-XSP10-E264-AUT-SIST",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_PREV_RETIRADA D PACOTES HCS",
+   "descricao": "P_2S_ELETMEC_INSP_PREV_DUMPERS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-12",
    "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9080076",
+   "equip": "11442861",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "7D_ANAUT_MONITORAMENTO PYMES",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "ANAUT_05"
+  },
+  {
+   "ordem": "9079692",
+   "equip": "11310355",
+   "local": "MLB-XSP10-E264-AUT-ESTE",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "LIDER_8"
   },
   {
    "ordem": "9080073",
@@ -5338,28 +4975,6 @@
    "inicio": "",
    "programada": "2026-12-12",
    "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079692",
-   "equip": "11310355",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSPEÇÃO_EST_VOLUM_VERDE",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9080076",
-   "equip": "11442861",
-   "local": "MLB-XSP10-E264-AUT-ESTE",
-   "tipo": "ZMPS",
-   "descricao": "7D_ANAUT_MONITORAMENTO PYMES",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "ANAUT_05"
   },
   {
    "ordem": "9079673",
@@ -5395,22 +5010,11 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079520",
-   "equip": "",
+   "ordem": "9079473",
+   "equip": "10831335",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079816",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS2",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-12",
@@ -5428,15 +5032,15 @@
    "responsavel": "LIDER_8"
   },
   {
-   "ordem": "9079850",
+   "ordem": "9079520",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS2",
    "tipo": "ZMPS",
-   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
+   "descricao": "P_1D_ELETMEC_CONTROLE DE ESTEIRAS SUPER.",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-12",
-   "responsavel": "LIDER_5"
+   "responsavel": "LIDER_8"
   },
   {
    "ordem": "9079782",
@@ -5450,11 +5054,33 @@
    "responsavel": "LIDER_8"
   },
   {
+   "ordem": "9079850",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS2",
+   "tipo": "ZMPS",
+   "descricao": "F_1D_AUT_INSP DE ILUMINAÇÃO CÂMERAS",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "LIDER_5"
+  },
+  {
    "ordem": "9079799",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS1",
    "tipo": "ZMPS",
    "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES ONDA NGR",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "LIDER_5"
+  },
+  {
+   "ordem": "9079765",
+   "equip": "",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
    "status": "Liberada",
    "inicio": "",
    "programada": "2026-12-12",
@@ -5483,6 +5109,17 @@
    "responsavel": "LIDER_8"
   },
   {
+   "ordem": "9079455",
+   "equip": "10831318",
+   "local": "MLB-XSP10-E264-AUT-CRS1",
+   "tipo": "ZMPS",
+   "descricao": "P_1D_ELETMEC_RESGATE DE PACOTES SVC",
+   "status": "Liberada",
+   "inicio": "",
+   "programada": "2026-12-12",
+   "responsavel": "LIDER_5"
+  },
+  {
    "ordem": "9079648",
    "equip": "",
    "local": "MLB-XSP10-E264-AUT-CRS1",
@@ -5492,28 +5129,6 @@
    "inicio": "",
    "programada": "2026-12-12",
    "responsavel": "LIDER_8"
-  },
-  {
-   "ordem": "9079765",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_ELETMEC_INSP DIÁRIA DOS INFEEDS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "LIDER_5"
-  },
-  {
-   "ordem": "9079711",
-   "equip": "",
-   "local": "MLB-XSP10-E264-AUT-CRS1",
-   "tipo": "ZMPS",
-   "descricao": "P_1D_AUT_INSPEÇÃO_CARRIERS_BLOQUEADOS",
-   "status": "Liberada",
-   "inicio": "",
-   "programada": "2026-12-12",
-   "responsavel": "LIDER_5"
   },
   {
    "ordem": "9080142",
